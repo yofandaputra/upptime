@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 163,
-    "timeDay": 173,
+    "timeDay": 79,
     "timeWeek": 186,
-    "timeMonth": 157,
+    "timeMonth": 154,
     "timeYear": 162,
     "dailyMinutesDown": {
       "2025-12-18": 17
@@ -25,18 +25,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/yamadabestid.com.ico",
     "slug": "yamada",
     "status": "down",
-    "uptime": "29.29%",
+    "uptime": "29.24%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 313,
-    "timeDay": 24,
-    "timeWeek": 40,
-    "timeMonth": 47,
+    "time": 311,
+    "timeDay": 25,
+    "timeWeek": 38,
+    "timeMonth": 46,
     "timeYear": 91,
     "dailyMinutesDown": {
-      "2026-12-06": 264,
+      "2026-12-07": 286,
+      "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
@@ -399,8 +400,7 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
-      "2025-12-07": 1440
+      "2025-12-08": 1440
     }
   },
   {
@@ -415,9 +415,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 130,
-    "timeDay": 59,
-    "timeWeek": 80,
-    "timeMonth": 90,
+    "timeDay": 57,
+    "timeWeek": 75,
+    "timeMonth": 89,
     "timeYear": 109,
     "dailyMinutesDown": {
       "2025-12-13": 20,
@@ -441,9 +441,9 @@
     "uptimeYear": "100.00%",
     "time": 200,
     "timeDay": 35,
-    "timeWeek": 117,
-    "timeMonth": 160,
-    "timeYear": 181,
+    "timeWeek": 108,
+    "timeMonth": 152,
+    "timeYear": 180,
     "dailyMinutesDown": {}
   },
   {
@@ -457,11 +457,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 284,
-    "timeDay": 363,
-    "timeWeek": 284,
-    "timeMonth": 278,
-    "timeYear": 275,
+    "time": 285,
+    "timeDay": 717,
+    "timeWeek": 333,
+    "timeMonth": 300,
+    "timeYear": 277,
     "dailyMinutesDown": {
       "2026-03-28": 135,
       "2026-05-05": 73
